@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">ಕರುನಾಡ ವನ್ಯ</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">ಮುಖಪುಟ</string>
+    <string name="nav_wiki">ವಿಕಿ</string>
+    <string name="nav_alerts">ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="nav_safety">ಸುರಕ್ಷತೆ</string>
+    <string name="nav_sounds">ಶಬ್ದಗಳು</string>
+    <string name="nav_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="nav_favorites">ನೆಚ್ಚಿನವು</string>
+
+    <!-- Screen Titles -->
+    <string name="title_wildlife_wiki">ವನ್ಯಜೀವಿ ವಿಕಿ</string>
+    <string name="title_forest_sounds">ಅರಣ್ಯ ಶಬ್ದಗಳು</string>
+    <string name="title_safety_guide">ಸುರಕ್ಷತಾ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="title_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="title_alerts">ವನ್ಯಜೀವಿ ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="title_favorites">ನಿಮ್ಮ ನೆಚ್ಚಿನವುಗಳು</string>
+
+    <!-- Settings -->
+    <string name="settings_language">ಭಾಷೆ</string>
+    <string name="settings_english">English</string>
+    <string name="settings_kannada">ಕನ್ನಡ</string>
+    <string name="settings_notifications">ಪುಶ್ ಅಧಿಸೂಚನೆಗಳು</string>
+    <string name="settings_dark_mode">ಡಾರ್ಕ್ ಮೋಡ್</string>
+    <string name="settings_location_alerts">ಸ್ಥಳದ ಎಚ್ಚರಿಕೆಗಳು</string>
+
+    <!-- Alerts -->
+    <string name="btn_report_alert">ವರದಿ ಮಾಡಿ</string>
+    <string name="label_real_time_sightings">ಕ್ಷೇತ್ರದಿಂದ ನೇರ ಮಾಹಿತಿ</string>
+    <string name="label_danger_zone">ಅಪಾಯಕಾರಿ ವಲಯ</string>
+    <string name="label_priority_high">ಹೆಚ್ಚಿನ ಆದ್ಯತೆ</string>
+    <string name="label_priority_medium">ಮಧ್ಯಮ ಆದ್ಯತೆ</string>
+    <string name="label_priority_low">ಕಡಿಮೆ ಆದ್ಯತೆ</string>
+    <string name="msg_critical_nearby">ಗಂಭೀರ: ಸಮೀಪದಲ್ಲಿ %1$s ಪತ್ತೆಯಾಗಿದೆ!</string>
+    <string name="empty_alerts_title">ಯಾವುದೇ ಸಕ್ರಿಯ ವನ್ಯಜೀವಿ ಎಚ್ಚರಿಕೆಗಳಿಲ್ಲ</string>
+    <string name="empty_alerts_desc">ಅರಣ್ಯವು ಪ್ರಸ್ತುತ ಶಾಂತವಾಗಿದೆ. ಸಮೀಪದಲ್ಲಿ ಯಾವುದೇ ವನ್ಯಜೀವಿ ಚಲನವಲನ ವರದಿಯಾದಲ್ಲಿ ನಾವು ನಿಮಗೆ ತಿಳಿಸುತ್ತೇವೆ.</string>
+    <string name="label_report_details">ವರದಿ ವಿವರಗಳು</string>
+    <string name="label_no_details">ಈ ವರದಿಗೆ ಹೆಚ್ಚಿನ ವಿವರಗಳಿಲ್ಲ.</string>
+    <string name="label_exact_location">ಖಚಿತವಾದ ಸ್ಥಳ</string>
+    <string name="label_danger_map">ಅಪಾಯಕಾರಿ ವಲಯದ ನಕ್ಷೆ</string>
+
+    <!-- Search & Filters -->
+    <string name="hint_search_animals">ಪ್ರಾಣಿಗಳನ್ನು ಹುಡುಕಿ</string>
+    <string name="hint_search_wiki">ಕರ್ನಾಟಕದ ಪ್ರಾಣಿ ಸಂಕುಲವನ್ನು ಅನ್ವೇಷಿಸಿ</string>
+    <string name="hint_search_wildlife">ವನ್ಯಜೀವಿಗಳನ್ನು ಹುಡುಕಿ...</string>
+    <string name="category_all">ಎಲ್ಲಾ</string>
+    <string name="category_mammals">ಸಸ್ತನಿಗಳು</string>
+    <string name="category_birds">ಪಕ್ಷಿಗಳು</string>
+    <string name="category_reptiles">ಸರಿಸೃಪಗಳು</string>
+    <string name="category_endangered">ಅಳಿವಿನಂಚಿನಲ್ಲಿರುವ</string>
+
+    <!-- Safety -->
+    <string name="label_safety_instructions">ಸುರಕ್ಷತಾ ಸೂಚನೆಗಳು</string>
+    <string name="safety_subtitle">ಅರಣ್ಯದಲ್ಲಿ ಬದುಕಲು ಅಗತ್ಯವಾದ ಸಲಹೆಗಳು</string>
+    <string name="safety_emergency_msg">ಶಾಂತವಾಗಿರಿ ಮತ್ತು ಪ್ರಾಣಿಗಳ ಬಳಿ ಹಠಾತ್ ಚಲನೆಯನ್ನು ತಪ್ಪಿಸಿ. ನಿಮ್ಮ ಸುರಕ್ಷತೆಯೇ ನಮ್ಮ ಆದ್ಯತೆ.</string>
+    <string name="safety_emergency_contacts">ತುರ್ತು ಸಂಪರ್ಕ ಸಂಖ್ಯೆಗಳು</string>
+    <string name="contact_forest_dept">ಅರಣ್ಯ ಇಲಾಖೆ</string>
+    <string name="contact_medical">ವೈದ್ಯಕೀಯ ತುರ್ತುಸ್ಥಿತಿ</string>
+    <string name="contact_rescue">ವನ್ಯಜೀವಿ ರಕ್ಷಣೆ</string>
+    <string name="empty_safety_title">ಯಾವುದೇ ಸುರಕ್ಷತಾ ಮಾರ್ಗದರ್ಶಿಗಳು ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="empty_safety_desc">ನಾವು ಪ್ರಸ್ತುತ ಇತ್ತೀಚಿನ ಅರಣ್ಯ ಬದುಕುಳಿಯುವ ಮಾರ್ಗದರ್ಶಿಗಳನ್ನು ಸಿದ್ಧಪಡಿಸುತ್ತಿದ್ದೇವೆ. ದಯವಿಟ್ಟು ನವೀಕರಿಸಿದ ಸುರಕ್ಷತಾ ಪ್ರೋಟೋಕಾಲ್‌ಗಳಿಗಾಗಿ ನಂತರ ಪರಿಶೀಲಿಸಿ.</string>
+
+    <!-- Home Screen -->
+    <string name="home_explore">ಅನ್ವೇಷಿಸಿ</string>
+    <string name="home_untamed_wild">ವನ್ಯಲೋಕ</string>
+    <string name="home_wildlife_alert">ವನ್ಯಜೀವಿ ಎಚ್ಚರಿಕೆ</string>
+    <string name="home_alert_desc">ಬಂಡೀಪುರ ಸಮೀಪ ಹುಲಿ ಚಲನವಲನ ಕಂಡುಬಂದಿದೆ. ಜಾಗರೂಕರಾಗಿರಿ.</string>
+    <string name="home_weather">ಹವಾಮಾನ</string>
+    <string name="home_safety">ಸುರಕ್ಷತೆ</string>
+    <string name="home_normal">ಸಾಮಾನ್ಯ</string>
+    <string name="home_clear_skies">ನಿರ್ಮಲ ಆಕಾಶ</string>
+    <string name="home_follow_paths">ಮಾರ್ಗಗಳನ್ನು ಅನುಸರಿಸಿ</string>
+    <string name="home_heart_of_karnataka">ಕರ್ನಾಟಕದ ಹೃದಯಭಾಗ</string>
+    <string name="home_about_desc">ಕರ್ನಾಟಕವು ಭಾರತದ ಅತ್ಯಂತ ವೈವಿಧ್ಯಮಯ ವನ್ಯಜೀವಿ ಅಭಯಾರಣ್ಯಗಳಿಗೆ ನೆಲೆಯಾಗಿದೆ. ಬಂಡೀಪುರದ ಭವ್ಯ ಹುಲಿಗಳಿಂದ ಹಿಡಿದು ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಹಸಿರು ಸಿರಿವರೆಗೆ, ಪ್ರಕೃತಿಯನ್ನು ಅದರ ಶುದ್ಧ ರೂಪದಲ್ಲಿ ಅನ್ವೇಷಿಸಿ.</string>
+    <string name="home_btn_discover">ವನ್ಯಜೀವಿಗಳನ್ನು ಅನ್ವೇಷಿಸಿ</string>
+
+    <!-- Sounds -->
+    <string name="sounds_nature_melodies">ನಿಸರ್ಗದ ಮಧುರ ಧ್ವನಿಗಳು</string>
+    <string name="empty_sounds_title">ಯಾವುದೇ ಅರಣ್ಯ ಶಬ್ದಗಳು ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string name="empty_sounds_desc">ಅವುಗಳ ವಿಶಿಷ್ಟ ಮಧುರ ಧ್ವನಿಗಳನ್ನು ಕೇಳಲು ಬೇರೆ ಪ್ರಾಣಿ ಅಥವಾ ಹಕ್ಕಿಗಾಗಿ ಹುಡುಕಲು ಪ್ರಯತ್ನಿಸಿ.</string>
+
+    <!-- Favorites -->
+    <string name="empty_favorites_title">ಇನ್ನೂ ಯಾವುದೇ ನೆಚ್ಚಿನ ವನ್ಯಜೀವಿಗಳನ್ನು ಸೇರಿಸಲಾಗಿಲ್ಲ</string>
+    <string name="empty_favorites_desc">ವನ್ಯಲೋಕವನ್ನು ಅನ್ವೇಷಿಸಲು ಪ್ರಾರಂಭಿಸಿ ಮತ್ತು ತ್ವರಿತ ಪ್ರವೇಶಕ್ಕಾಗಿ ನಿಮ್ಮ ನೆಚ್ಚಿನ ಪ್ರಾಣಿಗಳನ್ನು ಇಲ್ಲಿ ಉಳಿಸಿ.</string>
+
+    <!-- Common Actions -->
+    <string name="btn_play">ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="btn_pause">ನಿಲ್ಲಿಸಿ</string>
+    <string name="btn_favorite">ನೆಚ್ಚಿನದು</string>
+    <string name="btn_remove_favorite">ನೆಚ್ಚಿನವುಗಳಿಂದ ತೆಗೆದುಹಾಕಿ</string>
+    <string name="error_image_load">ಚಿತ್ರವನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="empty_wildlife">ಈ ಅರಣ್ಯದಲ್ಲಿ ಯಾವುದೇ ವನ್ಯಜೀವಿಗಳು ಕಂಡುಬಂದಿಲ್ಲ...</string>
+
+    <!-- Report Sighting -->
+    <string name="report_title">ವನ್ಯಜೀವಿ ಚಟುವಟಿಕೆಯನ್ನು ವರದಿ ಮಾಡಿ</string>
+    <string name="report_detecting_gps">ಜಿಪಿಎಸ್ ಮೂಲಕ ಸ್ಥಳ ಪತ್ತೆ ಮಾಡಲಾಗುತ್ತಿದೆ...</string>
+    <string name="report_location_detected">ಸ್ಥಳ ಪತ್ತೆಯಾಗಿದೆ</string>
+    <string name="report_location_not_detected">ಸ್ಥಳ ಪತ್ತೆಯಾಗಲಿಲ್ಲ</string>
+    <string name="report_btn_retry">ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="report_label_animal">ಕಂಡುಬಂದ ಪ್ರಾಣಿ</string>
+    <string name="report_hint_animal">ಪ್ರಾಣಿಯ ಪ್ರಕಾರವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="report_label_location_name">ಸ್ಥಳದ ಹೆಸರು (ಖಚಿತವಾದ ಸ್ಥಳ)</string>
+    <string name="report_hint_location_name">ಉದಾ: ಕಬಿನಿ ಹಿನ್ನೀರಿನ ಹತ್ತಿರ</string>
+    <string name="report_label_details">ಹೆಚ್ಚಿನ ವಿವರಗಳು</string>
+    <string name="report_hint_details">ನಡವಳಿಕೆ, ದಿಕ್ಕು, ಗಾತ್ರ, ಇತ್ಯಾದಿ.</string>
+    <string name="report_btn_submit">ವರದಿ ಸಲ್ಲಿಸಿ</string>
+</resources>

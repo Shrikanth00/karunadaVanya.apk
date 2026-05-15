@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Karunada-Vanya Premium Branding -->
+    <color name="forest_green_dark">#1B5E20</color>
+    <color name="forest_green_light">#4CAF50</color>
+    <color name="earth_brown">#5D4037</color>
+    <color name="safety_amber">#FFB300</color>
+    <color name="wildlife_charcoal">#121212</color>
+    <color name="premium_white">#F5F5F5</color>
+</resources>

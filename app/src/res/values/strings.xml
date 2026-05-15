@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">Karunada Vanya</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_wiki">Wiki</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_safety">Safety</string>
+    <string name="nav_sounds">Sounds</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Screen Titles -->
+    <string name="title_wildlife_wiki">Wildlife Wiki</string>
+    <string name="title_forest_sounds">Forest Sounds</string>
+    <string name="title_safety_guide">Safety Guide</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_alerts">Wildlife Alerts</string>
+
+    <!-- Settings -->
+    <string name="settings_language">Language</string>
+    <string name="settings_english">English</string>
+    <string name="settings_kannada">Kannada</string>
+    <string name="settings_notifications">Push Notifications</string>
+    <string name="settings_dark_mode">Dark Mode</string>
+    <string name="settings_location_alerts">Location Alerts</string>
+
+    <!-- Alerts -->
+    <string name="btn_report_alert">Report Alert</string>
+    <string name="label_real_time_sightings">Real-time sightings from the field</string>
+    <string name="label_danger_zone">DANGER ZONE</string>
+    <string name="label_priority_high">HIGH PRIORITY</string>
+    <string name="label_priority_medium">MEDIUM PRIORITY</string>
+    <string name="label_priority_low">LOW PRIORITY</string>
+    <string name="msg_critical_nearby">CRITICAL: %1$s detected nearby!</string>
+    <string name="empty_alerts">No alerts found nearby.</string>
+
+    <!-- Search & Filters -->
+    <string name="hint_search_animals">Search Animals</string>
+    <string name="hint_search_wiki">Explore the fauna of Karnataka</string>
+    <string name="hint_search_wildlife">Search wildlife...</string>
+    <string name="category_all">All</string>
+    <string name="category_mammals">Mammals</string>
+    <string name="category_birds">Birds</string>
+    <string name="category_reptiles">Reptiles</string>
+    <string name="category_endangered">Endangered</string>
+
+    <!-- Safety -->
+    <string name="label_safety_instructions">Safety Instructions</string>
+    <string name="safety_subtitle">Essential survival tips for the wild</string>
+    <string name="safety_emergency_msg">Stay calm and avoid sudden movements near wildlife. Your safety is our priority.</string>
+    <string name="safety_emergency_contacts">Quick Emergency Contacts</string>
+    <string name="contact_forest_dept">Forest Department</string>
+    <string name="contact_medical">Medical Emergency</string>
+    <string name="contact_rescue">Wildlife Rescue</string>
+
+    <!-- Home Screen -->
+    <string name="home_explore">Explore the</string>
+    <string name="home_untamed_wild">Untamed Wild</string>
+    <string name="home_wildlife_alert">Wildlife Alert</string>
+    <string name="home_alert_desc">Tiger activity reported near Bandipur. Exercise caution.</string>
+    <string name="home_weather">Weather</string>
+    <string name="home_safety">Safety</string>
+    <string name="home_normal">Normal</string>
+    <string name="home_clear_skies">Clear Skies</string>
+    <string name="home_follow_paths">Follow Paths</string>
+    <string name="home_heart_of_karnataka">The Heart of Karnataka</string>
+    <string name="home_about_desc">Karnataka is home to some of India\'s most diverse wildlife sanctuaries. From the majestic tigers of Bandipur to the lush greenery of the Western Ghats, discover nature in its purest form.</string>
+    <string name="home_btn_discover">Discover Wildlife</string>
+
+    <!-- Sounds -->
+    <string name="sounds_nature_melodies">Nature Melodies</string>
+</resources>

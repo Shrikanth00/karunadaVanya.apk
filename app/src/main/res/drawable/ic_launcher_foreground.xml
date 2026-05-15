@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.aapt.io/apk/res/mdpi"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Shield for Safety -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M54,15C40,15 28,19 28,19V45C28,60 54,78 54,78C54,78 80,60 80,45V19C80,19 68,15 54,15Z" />
+    <!-- Inner Forest Silhouette -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M54,20L62,35H46L54,20ZM44,40L54,25L64,40H44ZM40,55L54,35L68,55H40Z" />
+    <!-- Tiger Eye / Alert Detail -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,45C48,45 51,42 54,42C57,42 60,45 60,45C60,45 57,48 54,48C51,48 48,45 48,45Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M53,45A1,1 0,1 1,55 45A1,1 0,1 1,53 45" />
+</vector>
